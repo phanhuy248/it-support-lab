@@ -14,3 +14,7 @@
 - Đã làm: đưa PC01 vào domain lab.internal, tạo OU IT, KeToan, NhanSu cùng người dùng và nhóm, đăng nhập PC01 bằng LAB\kt01.
 - Xử lý yêu cầu: đặt lại mật khẩu, khóa, mở lại và chuyển phòng cho tài khoản.
 - Lỗi gặp và cách sửa: chưa biết tạo OU ở đâu, mở dsa.msc trên DC01 rồi chuột phải lab.internal để tạo.
+## Ngày 8: Thư mục dùng chung và phân quyền
+- Đã làm: tạo và chia sẻ thư mục KeToan, NhanSu trên DC01, bỏ quyền của nhóm Users, cấp quyền Modify cho GG_KeToan và GG_NhanSu.
+- Thử nghiệm: thêm ns01 vào GG_KeToan thì sau khi đăng nhập lại ns01 mở được thư mục Kế toán, thử xong gỡ ra.
+- Rút ra: quyền cấp theo nhóm, đổi nhóm phải đăng nhập lại mới có hiệu lực; quyền cuối cùng là quyền chặt hơn giữa Share và NTFS.
