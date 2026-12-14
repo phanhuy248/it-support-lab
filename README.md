@@ -3,6 +3,7 @@
 - Lỗi gặp: không thấy mục Internal Network trong Settings.
 - Cách sửa: chuyển cửa sổ Settings sang chế độ Expert.
 ![Ping từ DC01](images/ngay-04-ping-dc01.png)
+![Ping từ DC01](images/ngay-04-ping-pc01.png)
 
 ## Ngày 5: Active Directory và DNS
 - Đã làm: cài AD DS và DNS trên DC01, tạo domain lab.internal, trỏ DNS của PC01 về 192.168.10.10, nslookup ra đúng IP.
@@ -27,3 +28,12 @@
 - Thử nghiệm: thêm ns01 vào GG_KeToan thì sau khi đăng nhập lại ns01 mở được thư mục Kế toán, thử xong gỡ ra.
 - Rút ra: quyền cấp theo nhóm, đổi nhóm phải đăng nhập lại mới có hiệu lực; quyền cuối cùng là quyền chặt hơn giữa Share và NTFS.
 ![Bị chặn khỏi thư mục Kế toán](images/ngay-08-phan-quyen.png)
+
+## Ngày 9: Group Policy
+- Đã làm: đặt chính sách mật khẩu và khóa tài khoản sau 5 lần sai; tạo KeToan-Policy tự gắn ổ K: và chặn Control Panel cho phòng Kế toán; mở khóa tài khoản kt01.
+- Lỗi gặp: nhập sai mật khẩu nhiều lần, màn hình quay và báo "Invalid credentials, delaying next attempt".
+- Cách xử lý: chờ Windows hết thời gian trì hoãn rồi đăng nhập lại, mở khóa tài khoản trong dsa.msc.
+
+![Ổ mạng K](images/ngay-09-o-mang-k.png)
+![Chặn Control Panel](images/ngay-09-chan-control-panel.png)
+![Kết quả gpresult](images/ngay-09-gpresult.png)
